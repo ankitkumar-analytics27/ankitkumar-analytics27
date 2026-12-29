@@ -35,7 +35,7 @@ My career goal is to become a Data Analyst and help organizations make data-driv
 - Performed data cleaning and analysis using Python and Pandas.
 - Developed an interactive Power BI dashboard.
 
-[View Project](https://github.com/ankitkumar-analytics27/Telecom-Customer-Churn-Analysis)
+View Project
 
 ### 🚗 2. Vehicle Maintenance Dashboard
 
@@ -43,7 +43,7 @@ My career goal is to become a Data Analyst and help organizations make data-driv
 - Used SQL queries for data analysis.
 - Developed an interactive Power BI dashboard using DAX.
 
-[View Project](https://github.com/ankitkumar-analytics27/Vehicle-Maintenance-Dashboard)
+View Project
 
 ### 🍽️ 3. Zomato Restaurant Analysis
 
@@ -51,28 +51,25 @@ My career goal is to become a Data Analyst and help organizations make data-driv
 - Performed exploratory data analysis using Python and Pandas.
 - Created data visualizations using Matplotlib.
 
-[View Project](https://github.com/ankitkumar-analytics27/Zomato-Restaurant-Analysis)
+View Project
 
 ### 🛍️ 4. Customer Shopping Behaviour Analysis
 
 - Analyzed customer shopping patterns.
 - Created a Power BI dashboard to visualize business insights.
 
-[View Project](https://github.com/ankitkumar-analytics27/CustomerBehaviurAnalysis)
+View Project
 
-## 🎓 Education
+### 🛒 5. Super Store Sales Dashboard | Power BI
 
-**Bachelor of Computer Applications (BCA) in Data Science**
+- Developed an interactive Super Store Sales Dashboard using Microsoft Power BI.
+- Analyzed sales performance, profitability, customer segments, and regional trends.
+- Visualized monthly sales and profit trends for 2019 and 2020.
+- Analyzed sales by product category, sub-category, payment mode, and shipping mode.
+- Implemented interactive region filters for dynamic data analysis.
 
-Arka Jain University, Jamshedpur
-
-Expected Graduation: 2027
-
-## 🎯 Career Objective
-
-Seeking an entry-level Data Analyst opportunity where I can apply my skills in Python, SQL, Excel, and Power BI to solve real-world business problems.
-
-## 📫 Connect With Me
-
-- [LinkedIn](https://www.linkedin.com/in/ankit-kumar-ba1a79357)
-- [GitHub](https://github.com/ankitkumar-analytics27)
+**Key Performance Indicators:**
+- Total Sales: 1.57M
+- Total Profit: 175.26K
+- Total Quantity: 22K
+- Total Returns
